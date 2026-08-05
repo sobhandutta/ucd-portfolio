@@ -27,14 +27,14 @@ export default function AiUxPage() {
           <p className="ai-feat-body">The traditional handoff model (research → strategy → wireframes → high-fi → developer handoff → QA → feedback) loses fidelity at every boundary. By the time users see a design, it has drifted far from the original intent. Worse, the feedback loop is so slow that by the time learning arrives, the team has already moved on.</p>
         </div>
         <div>
-          <p style={{ fontFamily: "'Inter',sans-serif", fontSize: '10px', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#999', marginBottom: '14px' }}>Before: Traditional UX handoff model</p>
+          <p style={{ fontFamily: 'var(--mono)', fontSize: 'var(--step--1)', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#999', marginBottom: '14px' }}>Before: Traditional UX handoff model</p>
           <img src={`${base}images/future_of_ux_process/ux_before_ai.png`} alt="Traditional UX process" style={{ width: '100%', display: 'block', borderRadius: '8px' }} onClick={e => openLightbox((e.target as HTMLImageElement).src, (e.target as HTMLImageElement).alt)} />
         </div>
         <div>
           <p className="ai-feat-body">The AI-native approach treats UX design and front-end development as a single continuous discipline. Claude synthesises research, Figma AI accelerates design exploration, and Claude Code generates production-ready components directly from those designs, all within the same working session. A UX leader who thinks in systems and understands code is now dramatically more powerful than one who only operates in one domain.</p>
         </div>
         <div>
-          <p style={{ fontFamily: "'Inter',sans-serif", fontSize: '10px', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#4a4a8a', marginBottom: '14px' }}>After: AI-native UX loop</p>
+          <p style={{ fontFamily: 'var(--mono)', fontSize: 'var(--step--1)', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#4a4a8a', marginBottom: '14px' }}>After: AI-native UX loop</p>
           <img src={`${base}images/future_of_ux_process/ux_after_ai.png`} alt="AI-native UX loop" style={{ width: '100%', display: 'block', borderRadius: '8px' }} onClick={e => openLightbox((e.target as HTMLImageElement).src, (e.target as HTMLImageElement).alt)} />
         </div>
       </div>
@@ -71,8 +71,8 @@ export default function AiUxPage() {
 
         <div className="ai-img-section" style={{ marginTop: '48px' }}>
           <p className="ai-eyebrow">Design System</p>
-          <h3 style={{ fontFamily: "'EB Garamond',Georgia,serif", fontSize: '28px', fontWeight: 400, color: 'var(--ai-ink)', margin: '8px 0 12px', letterSpacing: '-0.01em' }}>Design tokens &amp; component foundations</h3>
-          <p style={{ fontFamily: "'Inter',sans-serif", fontSize: '15px', lineHeight: 1.75, color: 'var(--ai-muted)', maxWidth: '640px' }}>The design system built alongside this process: semantic tokens for colour, spacing, and typography, with component variants and dark/light mode support. Every decision traceable back to a token.</p>
+          <h3 style={{ fontFamily: 'var(--sans)', fontSize: 'var(--step-2)', fontWeight: 700, color: 'var(--ai-ink)', margin: '8px 0 12px', letterSpacing: '-0.01em' }}>Design tokens &amp; component foundations</h3>
+          <p style={{ fontFamily: 'var(--sans)', fontSize: 'var(--step-0)', lineHeight: 1.75, color: 'var(--ai-muted)', maxWidth: '640px' }}>The design system built alongside this process: semantic tokens for colour, spacing, and typography, with component variants and dark/light mode support. Every decision traceable back to a token.</p>
         </div>
         <div className="browser-frame browser-frame-inset" style={{ marginTop: '24px' }}>
           <div className="browser-chrome">
@@ -88,8 +88,8 @@ export default function AiUxPage() {
 
         <div className="ai-img-section" style={{ marginTop: '56px' }}>
           <p className="ai-eyebrow">Process Comparison</p>
-          <h3 style={{ fontFamily: "'EB Garamond',Georgia,serif", fontSize: '28px', fontWeight: 400, color: 'var(--ai-ink)', margin: '8px 0 12px', letterSpacing: '-0.01em' }}>Traditional UX cycle vs. AI-native workflow</h3>
-          <p style={{ fontFamily: "'Inter',sans-serif", fontSize: '15px', lineHeight: 1.75, color: 'var(--ai-muted)', maxWidth: '640px' }}>What used to take six weeks of sequential handoffs (research, synthesis, wireframes, review, design, build) now completes in five days. The compression isn't about cutting corners; it's about removing the waiting.</p>
+          <h3 style={{ fontFamily: 'var(--sans)', fontSize: 'var(--step-2)', fontWeight: 700, color: 'var(--ai-ink)', margin: '8px 0 12px', letterSpacing: '-0.01em' }}>Traditional UX cycle vs. AI-native workflow</h3>
+          <p style={{ fontFamily: 'var(--sans)', fontSize: 'var(--step-0)', lineHeight: 1.75, color: 'var(--ai-muted)', maxWidth: '640px' }}>What used to take six weeks of sequential handoffs (research, synthesis, wireframes, review, design, build) now completes in five days. The compression isn't about cutting corners; it's about removing the waiting.</p>
           <iframe src="https://sobhandutta.github.io/design-system/portfolio/timeline-comparison-light.html" title="Timeline comparison: traditional vs AI-native UX cycle" loading="lazy" style={{ display: 'block', width: '100%', border: 'none', marginTop: '24px', height: '430px' }} />
         </div>
       </div>

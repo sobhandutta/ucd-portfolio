@@ -43,7 +43,7 @@ export default function AiCodePage() {
         </div>
         <div className="ai-feat-right">
           <div className="ai-arch-box">
-            <p style={{ fontFamily: "'Inter',sans-serif", fontSize: '11px', fontWeight: 600, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#888', marginBottom: '24px' }}>Productivity Multiplier Framework</p>
+            <p style={{ fontFamily: 'var(--mono)', fontSize: '11px', fontWeight: 600, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#888', marginBottom: '24px' }}>Productivity Multiplier Framework</p>
             <svg viewBox="0 0 460 340" fill="none" xmlns="http://www.w3.org/2000/svg">
               <rect x="170" y="140" width="120" height="60" rx="4" fill="#f4f4f9" stroke="#4a4a8a" strokeWidth="1.5"/>
               <text x="230" y="164" textAnchor="middle" fill="#555577" fontFamily="Inter,sans-serif" fontSize="9" fontWeight="600" letterSpacing="0.08em">AI LAYER</text>
@@ -136,8 +136,8 @@ export default function AiCodePage() {
             { label: 'Phases', val: '6', sub: 'foundation → CI' },
           ].map(stat => (
             <div key={stat.label} style={{ background: '#fff', padding: '18px 16px', textAlign: 'center' }}>
-              <div style={{ fontSize: '10px', textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--ai-muted)', fontWeight: 600, fontFamily: "'Inter',sans-serif" }}>{stat.label}</div>
-              <div style={{ fontFamily: "'EB Garamond',serif", fontSize: '32px', fontWeight: 600, color: stat.valColor || 'var(--ai-ink)', marginTop: '6px', lineHeight: 1 }}>{stat.val}</div>
+              <div style={{ fontSize: '10px', textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--ai-muted)', fontWeight: 600, fontFamily: 'var(--mono)' }}>{stat.label}</div>
+              <div style={{ fontFamily: 'var(--mono)', fontSize: '32px', fontWeight: 600, color: stat.valColor || 'var(--ai-ink)', marginTop: '6px', lineHeight: 1 }}>{stat.val}</div>
               <div style={{ fontSize: '11px', color: 'var(--ai-muted)', marginTop: '4px' }}>{stat.sub}</div>
             </div>
           ))}
@@ -145,7 +145,7 @@ export default function AiCodePage() {
 
         <div style={{ display: 'grid', gridTemplateColumns: '1.3fr 1fr', gap: '32px', marginTop: '8px' }}>
           <div>
-            <p style={{ fontSize: '10px', textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--ai-muted)', fontWeight: 700, fontFamily: "'Inter',sans-serif", marginBottom: '14px', paddingBottom: '8px', borderBottom: '1px solid var(--ai-rule)' }}>Work Delivered by Phase</p>
+            <p style={{ fontSize: '10px', textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--ai-muted)', fontWeight: 700, fontFamily: 'var(--mono)', marginBottom: '14px', paddingBottom: '8px', borderBottom: '1px solid var(--ai-rule)' }}>Work Delivered by Phase</p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 0 }}>
               {[
                 { code: 'P1', sub: 'FND', title: 'Foundation', desc: 'ESLint, Prettier, EditorConfig & .nvmrc; cleared 20+ lint suppressions; memoized AiAssistantContext; extracted inline styles.', files: '~28' },
@@ -156,15 +156,15 @@ export default function AiCodePage() {
                 { code: 'P6', sub: 'FIX', title: 'Bug Fixes: mgmt-ui', desc: 'Fixed missing takeLatest import, undefined users var, redux-saga webpack 5 resolution, and source-map-loader ENOENT errors.', files: '4' },
               ].map((phase, i) => (
                 <div key={phase.code} style={{ display: 'grid', gridTemplateColumns: '44px 1fr auto', gap: '12px', alignItems: 'start', padding: '12px 0', borderBottom: i < 5 ? '1px solid var(--ai-rule)' : 'none' }}>
-                  <div style={{ width: '44px', height: '44px', borderRadius: '8px', background: '#f0f0f8', border: '1px solid var(--ai-rule)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: '11px', color: '#4a4a8a', lineHeight: 1, fontFamily: "'Inter',sans-serif" }}>
+                  <div style={{ width: '44px', height: '44px', borderRadius: '8px', background: '#f0f0f8', border: '1px solid var(--ai-rule)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: '11px', color: '#4a4a8a', lineHeight: 1, fontFamily: 'var(--sans)' }}>
                     {phase.code}<span style={{ fontSize: '8px', fontWeight: 500, color: 'var(--ai-muted)', marginTop: '2px' }}>{phase.sub}</span>
                   </div>
                   <div>
                     <div style={{ fontWeight: 600, fontSize: '14px', color: 'var(--ai-ink)' }}>{phase.title}</div>
                     <div style={{ fontSize: '11.5px', color: 'var(--ai-muted)', marginTop: '2px', lineHeight: 1.4 }}>{phase.desc}</div>
                   </div>
-                  <div style={{ fontFamily: "'EB Garamond',serif", fontSize: '18px', fontWeight: 600, textAlign: 'right', color: 'var(--ai-ink)', whiteSpace: 'nowrap' }}>
-                    {phase.files}<span style={{ display: 'block', fontFamily: "'Inter',sans-serif", fontSize: '9px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '.04em', color: 'var(--ai-muted)' }}>files</span>
+                  <div style={{ fontFamily: 'var(--mono)', fontSize: '18px', fontWeight: 600, textAlign: 'right', color: 'var(--ai-ink)', whiteSpace: 'nowrap' }}>
+                    {phase.files}<span style={{ display: 'block', fontFamily: 'var(--mono)', fontSize: '9px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '.04em', color: 'var(--ai-muted)' }}>files</span>
                   </div>
                 </div>
               ))}
@@ -172,29 +172,29 @@ export default function AiCodePage() {
           </div>
 
           <div>
-            <p style={{ fontSize: '10px', textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--ai-muted)', fontWeight: 700, fontFamily: "'Inter',sans-serif", marginBottom: '14px', paddingBottom: '8px', borderBottom: '1px solid var(--ai-rule)' }}>Component Refactoring: Lines of Code</p>
+            <p style={{ fontSize: '10px', textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--ai-muted)', fontWeight: 700, fontFamily: 'var(--mono)', marginBottom: '14px', paddingBottom: '8px', borderBottom: '1px solid var(--ai-rule)' }}>Component Refactoring: Lines of Code</p>
             {[
               { name: 'pQuickSearch', before: '4,157', after: '936', pct: '−77%', beforeW: '100%', afterW: '22.5%', label: 'monolith → modular split' },
               { name: 'AddRan', before: '2,805', after: '1,456', pct: '−48%', beforeW: '67.5%', afterW: '35%', label: 'extracted sub-components & hooks' },
               { name: 'AddDevice', before: '2,159', after: '1,784', pct: '−17%', beforeW: '52%', afterW: '43%', label: '3 monoliths → 16 focused files' },
             ].map(comp => (
               <div key={comp.name} style={{ marginBottom: '18px' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '12px', fontWeight: 600, marginBottom: '6px', fontFamily: "'Inter',sans-serif" }}>
-                  <span style={{ fontFamily: 'monospace' }}>{comp.name}</span>
+                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '12px', fontWeight: 600, marginBottom: '6px', fontFamily: 'var(--sans)' }}>
+                  <span style={{ fontFamily: 'var(--mono)' }}>{comp.name}</span>
                   <span style={{ color: 'var(--ai-muted)', fontWeight: 500 }}><s style={{ color: '#c0392b', textDecorationThickness: '1px' }}>{comp.before}</s> → {comp.after}</span>
                 </div>
                 <div style={{ height: '10px', background: '#f0f0f8', borderRadius: '6px', position: 'relative', overflow: 'hidden', border: '1px solid var(--ai-rule)' }}>
                   <div style={{ position: 'absolute', left: 0, top: 0, height: '100%', width: comp.beforeW, background: '#d0d0e8' }}></div>
                   <div style={{ position: 'absolute', left: 0, top: 0, height: '100%', width: comp.afterW, background: '#4a9a6a' }}></div>
                 </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '10.5px', color: 'var(--ai-muted)', marginTop: '4px', fontFamily: "'Inter',sans-serif" }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '10.5px', color: 'var(--ai-muted)', marginTop: '4px', fontFamily: 'var(--sans)' }}>
                   <span>{comp.label}</span>
                   <span style={{ color: '#2a6a3a', fontWeight: 600 }}>{comp.pct}</span>
                 </div>
               </div>
             ))}
 
-            <p style={{ fontSize: '10px', textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--ai-muted)', fontWeight: 700, fontFamily: "'Inter',sans-serif", marginBottom: '14px', paddingBottom: '8px', borderBottom: '1px solid var(--ai-rule)' }}>Delivery Timeline: 9 Merged PRs</p>
+            <p style={{ fontSize: '10px', textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--ai-muted)', fontWeight: 700, fontFamily: 'var(--mono)', marginBottom: '14px', paddingBottom: '8px', borderBottom: '1px solid var(--ai-rule)' }}>Delivery Timeline: 9 Merged PRs</p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 0 }}>
               {[
                 { date: 'Apr 21', title: 'Code Quality & Performance', sub: 'Phases 1–3', pr: 'PR #1524' },
@@ -205,11 +205,11 @@ export default function AiCodePage() {
                 { date: 'May 28–29', title: 'Dark mode', sub: ' readability + theming & component redesigns', pr: 'PR #1587 · #1588' },
               ].map(entry => (
                 <div key={entry.date} style={{ display: 'grid', gridTemplateColumns: '56px 1fr', gap: '10px', padding: '5px 0' }}>
-                  <div style={{ fontFamily: 'monospace', fontSize: '10px', fontWeight: 500, color: '#4a4a8a', textAlign: 'right', paddingTop: '3px' }}>{entry.date}</div>
+                  <div style={{ fontFamily: 'var(--mono)', fontSize: '10px', fontWeight: 500, color: '#4a4a8a', textAlign: 'right', paddingTop: '3px' }}>{entry.date}</div>
                   <div style={{ fontSize: '11.5px', lineHeight: 1.35, borderLeft: '1px solid var(--ai-rule)', paddingLeft: '13px', position: 'relative' }}>
                     <span style={{ position: 'absolute', left: '-4px', top: '4px', width: '7px', height: '7px', borderRadius: '50%', background: '#4a4a8a', display: 'block' }}></span>
                     <strong>{entry.title}</strong>{entry.sub}
-                    <div style={{ fontFamily: 'monospace', fontSize: '9.5px', color: 'var(--ai-muted)', marginTop: '1px' }}>{entry.pr}</div>
+                    <div style={{ fontFamily: 'var(--mono)', fontSize: '9.5px', color: 'var(--ai-muted)', marginTop: '1px' }}>{entry.pr}</div>
                   </div>
                 </div>
               ))}
