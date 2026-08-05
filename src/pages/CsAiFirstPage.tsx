@@ -38,9 +38,9 @@ export default function CsAiFirstPage() {
       </div>
 
       <div style={{ maxWidth: '1160px', margin: '0 auto', padding: '48px 40px 40px' }}>
-        <p style={{ fontFamily: "'Inter',sans-serif", fontSize: '11px', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--gray)', marginBottom: '16px' }}>Case Study · Ataya · 2025–26</p>
-        <h1 style={{ fontFamily: "'EB Garamond',Georgia,serif", fontSize: '56px', fontWeight: 400, lineHeight: 1.1, letterSpacing: '-0.02em', color: 'var(--black)', maxWidth: '760px', marginBottom: '20px' }}>Accelerating to AI-First UX</h1>
-        <p style={{ fontFamily: "'Inter',sans-serif", fontSize: '16px', lineHeight: 1.7, color: 'var(--gray)', maxWidth: '600px' }}>Designing the UX and interface architecture for an AI-native 5G network management platform, where AI is not a feature but the core of how the product thinks and acts.</p>
+        <p style={{ fontFamily: 'var(--mono)', fontSize: 'var(--step--1)', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--gray)', marginBottom: '16px' }}>Case Study · Ataya · 2025–26</p>
+        <h1 style={{ fontFamily: 'var(--sans)', fontSize: 'var(--step-4)', fontWeight: 700, lineHeight: 1.1, letterSpacing: '-0.02em', color: 'var(--black)', maxWidth: '760px', marginBottom: '20px' }}>Accelerating to AI-First UX</h1>
+        <p style={{ fontFamily: 'var(--sans)', fontSize: 'var(--step-0)', lineHeight: 1.7, color: 'var(--gray)', maxWidth: '600px' }}>Designing the UX and interface architecture for an AI-native 5G network management platform, where AI is not a feature but the core of how the product thinks and acts.</p>
       </div>
 
       <div className="cs-container">
