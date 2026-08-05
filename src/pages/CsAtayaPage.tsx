@@ -44,12 +44,13 @@ export default function CsAtayaPage() {
         <button onClick={() => navigate('/')} className="back-btn">← Case Studies</button>
       </div>
 
-      <div className="cs-hero-wrap">
+      {/* <div className="cs-hero-wrap">
         <img src={`${base}images/universal_connectivity_platform/banner.png`} alt="Universal Connectivity Platform" className="cs-hero" />
-      </div>
+      </div> */}
 
       <div className="cs-container">
 
+        {/* ── INTRO ── */}
         <div className="cs-intro">
           <div>
             <p className="cs-label">Case Study</p>
@@ -68,17 +69,18 @@ export default function CsAtayaPage() {
               <span className="cs-tag">Cloud-First</span>
             </div>
             <div style={{ marginTop: '28px' }}>
-              <img src={`${base}images/universal_connectivity_platform/ataya_logo.png`} alt="Ataya logo" style={{ height: '28px', width: 'auto', opacity: 0.75 }} />
+              <img src={`${base}images/universal_connectivity_platform/ataya_logo.png`} alt="Ataya logo" style={{ height: '58px', width: 'auto', opacity: 0.75 }} />
             </div>
           </div>
           <div>
             <p className="cs-lead">I joined Ataya in early 2022 as the first US employee, with a mandate to deliver a complete product within three months from infrastructure that had no UX layer at all.</p>
-            <p className="cs-body">The company had acquired a proven 5G infrastructure from ITRI, but there was no product experience to show customers. I assembled and led a cross-functional team, worked directly with the CEO and VP of Product to define vision and architecture, and coordinated on-site and offshore teams through a rapid sprint cycle to hit the deadline.</p>
-            <p className="cs-body">Along the way I also designed the company's logo, which is still in use today.</p>
+            <p className="cs-body">The company had acquired a proven 5G infrastructure from ITRI, but there was no product experience to show customers. I assembled and led a cross-functional team, worked directly with the CEO and VP of Product to define vision and architecture, and coordinated on-site and offshore teams through a rapid sprint cycle to hit the deadline. Along the way I also designed the company's logo.</p>
             <p className="cs-body">Two years later, Ataya's Universal Connectivity Platform supports 5G, Wi-Fi, wired, LoRa, and OT device types in a single unified dashboard, trusted by customers including Qucell, ADLINK, Marubun, Quanta Computer, Accuver Group, and Opticoms.</p>
+            <p className="cs-body">We shipped the first release with an assumption we hadn't yet tested: that anyone deploying private 5G would have deep familiarity with 5G core architecture: AMF, SMF, UPF, and the functions in between. We were about to find out how wrong that was.</p>
           </div>
         </div>
 
+        {/* ── TIMELINE ── */}
         <div className="cs-section">
           <p className="cs-section-label">Timeline</p>
           <h2 className="cs-section-title">From zero to enterprise, in phases</h2>
@@ -87,7 +89,7 @@ export default function CsAtayaPage() {
               <div className="cs-timeline-date">Early 2022</div>
               <div>
                 <p className="cs-timeline-head">The first 90 days</p>
-                <p className="cs-body">Joining as the first US employee, I immediately hired developers, created product requirements, and designed the full UX flow for the on-premise release. Working in close collaboration with engineering and stakeholders, we shipped the first version of the platform in under three months: a fully functional on-premise product that could be demonstrated to enterprise customers.</p>
+                <p className="cs-body">I hired developers, created product requirements, and designed the full UX flow for the on-premise release. Working in close collaboration with engineering and stakeholders, we shipped the first version of the platform in under three months: a fully functional on-premise product that could be demonstrated to enterprise customers.</p>
                 <img src={`${base}images/universal_connectivity_platform/onboarding_flow.png`} alt="Onboarding flow" className="cs-img-full" onClick={lb} />
                 <p className="cs-img-caption">Onboarding flow, designed to get network operators from zero to active in minutes</p>
               </div>
@@ -104,22 +106,55 @@ export default function CsAtayaPage() {
               <div className="cs-timeline-date">Late 2022</div>
               <div>
                 <p className="cs-timeline-head">Understand the user</p>
-                <p className="cs-body">With the first releases shipped, we turned our focus to the deeper design problem: making a networking product that doesn't require a networking engineer. The assumption that telecom tools are inherently complex needed to be challenged head-on.</p>
-                <p className="cs-body">I led a structured research programme: task-based usability sessions, qualitative interviews with internal stakeholders and real customers, and design critique workshops. We mapped pain points, tested the product's value proposition with new users, and used the findings to drive a significant redesign of the core flows.</p>
-                <img src={`${base}images/universal_connectivity_platform/persona_view.png`} alt="User personas" className="cs-img-full" onClick={lb} />
-                <p className="cs-img-caption">Research-derived personas, from network engineers to operations managers and C-suite</p>
+                <p className="cs-body">With two releases shipped, the focus shifted to the harder question: were we building for the right user, in the right way? We ran a structured research programme to find out, and the findings drove a significant redesign of the core flows.</p>
               </div>
             </div>
           </div>
         </div>
 
+        {/* ── RESEARCH ── */}
+        <div className="cs-section">
+          <p className="cs-section-label">Research</p>
+          <h2 className="cs-section-title">Challenging the assumption that telecom tools have to be complex</h2>
+          <p className="cs-body">We shipped two releases before running structured user research. That sequencing gave us real product to test against, but it also meant we had assumptions baked into shipped code. The research was as much about surfacing what we had gotten wrong as validating what we had gotten right.</p>
+          <p className="cs-body">As we learned 5G ourselves, we mirrored the architecture in the interface. The mental model user was someone who understood network functions the way the engineering team did, someone who would want direct control over each layer. "Simple" meant presenting the right configuration controls, not abstracting the complexity away.</p>
+          <div className="cs-two-col">
+            <div>
+              <p className="cs-body">We tested the v0.5 release with the full range of anticipated users: network engineers managing existing carrier infrastructure, operations managers responsible for uptime, and C-suite evaluators making the buying decision. The signal from all three was consistent: ease of installation and speed to first service mattered far more than depth of configuration control. Customers wanted the system ready to serve, not a workbench they had to configure from the ground up.</p>
+              <p className="cs-body">The finding that changed the direction was straightforward: none of our customers had meaningful 5G experience. They weren't choosing to ignore the AMF or SMF configuration panels. They genuinely didn't know what they were, and didn't need to. The technical baseline we had designed against didn't exist in the market we were actually serving.</p>
+            </div>
+            <div>
+              <img src={`${base}images/universal_connectivity_platform/persona_view.png`} alt="User personas" className="cs-img" onClick={lb} />
+              <p className="cs-img-caption">Research-derived personas, from network engineers to operations managers and C-suite</p>
+            </div>
+          </div>
+          <p className="cs-body">We had been designing for network engineers and technical buyers. Research showed us the real daily user: systems integrators from MSP partners, engineers with solid networking skills who had never deployed 5G before and weren't going to develop deep expertise for this engagement. For them, simplicity wasn't about cleaner configuration screens. It was about remote access, reliable monitoring, and a system that could be stood up at a customer site and handed over without a week of training.</p>
+        </div>
+
+        {/* ── THE GRAVEYARD ── */}
+        <div className="cs-section">
+          <p className="cs-section-label">The Graveyard</p>
+          <h2 className="cs-section-title">What the research changed — and what we rebuilt</h2>
+          <p className="cs-body">The Late 2022 research drove a significant redesign of the core flows. Here is what we killed and why.</p>
+
+          <p className="cs-body">The onboarding flow shown earlier is the post-research version. The original asked on-site installers to work through a branching sequence: "Install Kubernetes Leader and connect Management Portal, Install Kubernetes Follower," then prompted for Kubernetes Management NIC, Kubernetes Management IP, Kubernetes Management Gateway, and Management Master Information. In user testing, MSP installers stalled at the first screen. These weren't obscure edge cases. They were the entry point.</p>
+          <img src={`${base}images/universal_connectivity_platform/early_onboarding.png`} alt="Original onboarding — Kubernetes installation steps before simplification" className="cs-img-full" onClick={lb} />
+          <p className="cs-body">We went through several iterations: first replacing technical terms with plain language, then eventually eliminating the on-premise installation sequence entirely with the cloud version. Operators subscribe, the 5G core is live on the cloud, and no one has to configure a Kubernetes node on first run.</p>
+
+          <p className="cs-body" style={{ marginTop: '32px' }}>The original dashboard was designed around 5G architecture. Every network function (AMF, SMF, UPF, UDM, PCF) had its own section with corresponding configuration controls. It was comprehensive in a way that made sense if you had spent months learning how a 5G core worked. Put in front of an MSP installer seeing a private 5G system for the first time, it was overwhelming.</p>
+          <p className="cs-body">We stripped the surface back to what operators actually needed to know: how many gNB are connected, whether 5G service is healthy, current traffic levels, and proactive alerts if something needs attention. Advanced configuration still exists, but it's no longer the first thing you see.</p>
+
+          <p className="cs-body" style={{ marginTop: '32px' }}>The redesign was guided by a new rule: given an IP range, the system should determine the rest. Configuration that applied globally needed to be set once, not re-entered in every flow. Anything a user would never change from the default was hidden by default. The result was a configuration surface that felt approachable, not because we dumbed it down but because we got precise about what control actually meant to the people using it.</p>
+        </div>
+
+        {/* ── CORE FEATURE ── */}
         <div className="cs-section">
           <p className="cs-section-label">Core Feature</p>
           <h2 className="cs-section-title">One dashboard to rule them all</h2>
           <div className="cs-two-col">
             <div>
-              <p className="cs-body">The central design principle of the Universal Core is radical consolidation. Before Ataya, enterprise networks required a separate dashboard for every access technology: one for Wi-Fi, another for 5G, another for wired infrastructure. Operations teams were constantly context-switching between tools.</p>
-              <p className="cs-body">We designed a unified monitoring interface that surfaces 5G, Wi-Fi, wired, LoRa, and OT devices (including industrial Modbus and Profinet through gateways) in a single view, with consistent interaction patterns across all device types.</p>
+              <p className="cs-body">The central design principle of the Universal Core is radical consolidation. Before Ataya, enterprise networks required a separate dashboard for every access type. As we added Wi-Fi and LAN to the platform's 5G base, the same problem appeared each time: a new module, a new interface pattern, MSP engineers switching context to do the same job across different layers. That's where things got missed. Research made a unified view non-negotiable.</p>
+              <p className="cs-body">Ataya Harmony surfaces 5G, Wi-Fi, wired, LoRa, and OT devices (including industrial Modbus and Profinet through gateways) in a single view, with one consistent interaction model across all access types.</p>
               <div className="cs-quote">"Eliminate the dashboard sprawl. If operators have to switch tools, we haven't finished the job."</div>
             </div>
             <div>
@@ -131,6 +166,7 @@ export default function CsAtayaPage() {
           <p className="cs-img-caption">Network topology view, real-time status across the entire multi-access estate</p>
         </div>
 
+        {/* ── SECURITY ── */}
         <div className="cs-section">
           <p className="cs-section-label">Security</p>
           <h2 className="cs-section-title">Zero Trust across every access type</h2>
@@ -142,22 +178,12 @@ export default function CsAtayaPage() {
             <div>
               <p className="cs-body">Most security products bolt Zero Trust onto Wi-Fi and call it done. Ataya extends it consistently across every access type (5G, Wi-Fi, wired, LoRa) through a single unified policy dashboard that operators can actually understand and maintain.</p>
               <p className="cs-body">Designing the policy interface was one of the highest-stakes UX challenges on the project. A misconfigured policy can take down network access for an entire site. The interface needed to be powerful enough for security architects and safe enough for operations staff, with clear affordances that make dangerous actions feel appropriately weighty.</p>
-              <div className="cs-feature-list" style={{ marginTop: 0 }}>
-                {[
-                  { key: 'Unified Policy Dashboard', val: 'Consistent Zero Trust enforcement across all access types in a single interface.' },
-                  { key: 'Coordinated Threat Detection', val: 'Dual-mode device coverage eliminates the security gaps that exist between separate tools.' },
-                  { key: 'Identity-Based Access', val: 'Policies follow the user and device identity, not the IP address or physical port.' },
-                ].map(row => (
-                  <div key={row.key} className="cs-feature-row">
-                    <span className="cs-feature-key">{row.key}</span>
-                    <span className="cs-feature-val">{row.val}</span>
-                  </div>
-                ))}
-              </div>
+              <p className="cs-body">The Zero Trust architecture came from prior expertise (specifically from building the Elisity security product), not from user discovery. It was a strategic bet that enterprise buyers would need consistent security enforcement across all access types. What research did surface was a different gap: operators had the policy controls but not the visibility to know whether those policies were actually working. The 360-degree visibility layer (what's connected, what's at risk, whether enforcement is firing correctly) is the work that continues now.</p>
             </div>
           </div>
         </div>
 
+        {/* ── INFRASTRUCTURE ── */}
         <div className="cs-section">
           <p className="cs-section-label">Infrastructure</p>
           <h2 className="cs-section-title">Cloud-native, identity-driven microsegmentation</h2>
@@ -166,11 +192,13 @@ export default function CsAtayaPage() {
           <p className="cs-img-caption">Product portal views, cloud management plane across on-premise radios and edge devices</p>
         </div>
 
+        {/* ── FOUNDATION ── */}
         <div className="cs-section">
           <p className="cs-section-label">Foundation</p>
           <h2 className="cs-section-title">A design system built for scale</h2>
           <p className="cs-body">The first version of the product was built ad hoc: each part of the team made independent design decisions, resulting in visual inconsistencies and unpredictable component behaviour across screens. To fix this and accelerate development, I built a comprehensive design system and shared UI library from the ground up.</p>
-          <p className="cs-body">We unified typography around a single versatile typeface, Roboto, and created a detailed web style guide covering every component state: buttons, forms, data tables, navigation modules, alerts, and layout sections. The system spans the product, marketing site, and business materials, ensuring a coherent brand experience at every touchpoint.</p>
+          <p className="cs-body">The problem became visible when customers used both the network management and security applications side by side. The same button appeared in three different weights. Data tables used different row heights. Forms asked for the same information in different sequences. When a customer in a product demo pointed at two screens and asked why they felt like different products, they were right. The design system came from that moment. It wasn't a technical improvement; it was a credibility problem that was costing us in the room.</p>
+          <p className="cs-body">We unified typography around Roboto and built a comprehensive style guide covering every component state, spanning the product, marketing site, and business materials.</p>
           <div className="cs-img-grid">
             <div>
               <img src={`${base}images/universal_connectivity_platform/design_system_view.png`} alt="Design system" className="cs-img" onClick={lb} />
@@ -183,6 +211,32 @@ export default function CsAtayaPage() {
           </div>
         </div>
 
+        {/* ── OUTCOME ── */}
+        <div className="cs-section">
+          <p className="cs-section-label">Outcome</p>
+          <h2 className="cs-section-title">What the redesign actually changed</h2>
+          <p className="cs-body">Customers became genuine partners in the iteration, reviewing releases, flagging regressions, and shaping the roadmap in ways that made the product sharper with every cycle. When NTT evaluated Ataya Harmony against several established competitors, their feedback was direct:</p>
+          <div className="cs-quote">"Ataya Harmony exceeded expectations across every dimension — price, service reliability, and overall user experience."</div>
+          <p className="cs-body">The product won that evaluation. In 2024, Ataya was recognised as a Gartner Cool Vendor: external validation that radical simplicity for a technically complex domain was commercially credible.</p>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '24px', background: '#f4f7fb', border: '1px solid #d0dde8', borderRadius: '6px', padding: '24px 32px', margin: '20px 0' }}>
+            <div style={{ background: '#0a2547', borderRadius: '4px', padding: '18px 16px', minWidth: '128px', textAlign: 'center' as const, flexShrink: 0 }}>
+              <div style={{ color: '#ffffff', fontFamily: 'Georgia, "Times New Roman", serif', fontSize: '14px', fontWeight: 700, letterSpacing: '0.01em', marginBottom: '7px' }}>Gartner.</div>
+              <div style={{ color: '#ffffff', fontFamily: "'Inter', sans-serif", fontSize: '19px', fontWeight: 800, lineHeight: 1.05, letterSpacing: '0.06em', textTransform: 'uppercase' as const }}>COOL<br />VENDOR</div>
+              <div style={{ color: '#4dd0e1', fontFamily: "'Inter', sans-serif", fontSize: '21px', fontWeight: 700, marginTop: '5px' }}>2024</div>
+              <div style={{ color: '#7a9ab8', fontFamily: "'Inter', sans-serif", fontSize: '9px', marginTop: '3px' }}>™</div>
+            </div>
+            <p style={{ fontFamily: "'Inter', sans-serif", fontWeight: 700, fontSize: '16px', color: '#0a2547', lineHeight: 1.45, margin: 0 }}>
+              Ataya Named a Cool Vendor in the<br />
+              Gartner<sup>®</sup> Cool Vendors™ in Private 5G 2024
+            </p>
+          </div>
+
+          <p className="cs-body">The onboarding north star was zero-touch deployment. Research confirmed it wasn't aspirational: it was what MSP partners needed to deploy at scale across customer sites. The redesign reduced the configuration surface to the minimum viable questions, with the system provisioning everything it could determine automatically. Proactive hardware compatibility checks replaced the silent failures that had previously required vendor calls. The cloud version completed the journey: the entire on-premise installation sequence was eliminated.</p>
+
+          <p className="cs-body">The shift from network engineer to MSP systems integrator as the primary user proved right in practice. The platform's growth in the MSP channel confirmed the research direction: partners deploying for multiple customers needed remote management, flexible branding, and easy integration with their existing tooling, not deeper 5G configurability. The product's positioning shifted to match.</p>
+        </div>
+
+        {/* ── REFLECTION ── */}
         <div className="cs-section">
           <p className="cs-section-label">Reflection</p>
           <h2 className="cs-section-title">Looking forward</h2>
@@ -199,8 +253,8 @@ export default function CsAtayaPage() {
             </div>
             <div>
               <p className="cs-body">Witnessing Ataya grow from a small team with a 5G infrastructure asset to a company trusted by enterprise clients across Asia and beyond has been one of the most rewarding experiences of my career.</p>
-              <p className="cs-body">We've turned a technical capability into a product people want to use, which is the hardest thing in enterprise software. The next chapter involves pushing deeper into AI-native network management, where the interface isn't a dashboard but a reasoning system that tells operators what matters before they ask.</p>
-              <p className="cs-body">I'm proud of what this team has built, and even more excited about where we're going.</p>
+              <p className="cs-body">The SIM management feature for MSP Admin showed a better design sequence. Before a single screen was designed, I interviewed NTT systems integrators directly, mapped their existing workflow, understood what they were doing in other products, and built quick prototypes to validate before anything was implemented. That sequence (user context first, prototype second, build third) produced a tighter result in less time. On the next 0→1, that process would start at the feature level from day one, not wait for a dedicated research programme.</p>
+              <p className="cs-body">The initial research captured what network engineers needed. What the market ultimately confirmed was a broader truth: as Ataya's customer base matured toward MSP partnerships and vendor integrations, every priority that research had surfaced (simplicity, remote operability, white-label flexibility, easy integration) was exactly what closed deals. The research didn't just improve the product. It pointed at the right market.</p>
             </div>
           </div>
         </div>

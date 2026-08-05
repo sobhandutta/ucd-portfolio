@@ -1,7 +1,5 @@
 import { useNavigate } from 'react-router-dom'
 
-const base = import.meta.env.BASE_URL
-
 export default function WorkPage() {
   const navigate = useNavigate()
 
@@ -15,39 +13,24 @@ export default function WorkPage() {
       <ul className="work-list">
 
         <li className="work-item" onClick={() => navigate('/work/ai-first')}>
-          <div className="work-year">
-            <img src={`${base}images/accelerating_ai_first_ux/thumb.png`} className="work-thumb" alt="" />
-            <span className="work-year-label">2025</span>
-          </div>
-          <div className="work-info">
-            <h2 className="work-title">Accelerating to AI-First UX</h2>
-            <p className="work-desc">In 6G, AI moves from supporting the network to being built into its core design. This "AI-native" approach means AI is embedded directly into how the network controls, manages, and processes data.</p>
-            <p className="work-role">Director of UX Design and UI Architecture @ Ataya</p>
-          </div>
+          <p className="work-meta">2025 · Ataya · Director of UX Design and UI Architecture</p>
+          <h2 className="work-title">Accelerating to AI-First UX</h2>
+          <p className="work-desc">In 6G, AI moves from supporting the network to being built into its core design. AI is embedded directly into how the network controls, manages, and processes data — and UX has to keep up.</p>
+          <span className="work-card-link">Read case study →</span>
         </li>
 
         <li className="work-item" onClick={() => navigate('/work/ataya')}>
-          <div className="work-year">
-            <img src={`${base}images/universal_connectivity_platform/thumb.jpg`} className="work-thumb" alt="" />
-            <span className="work-year-label">2022</span>
-          </div>
-          <div className="work-info">
-            <h2 className="work-title">Universal Connectivity Platform</h2>
-            <p className="work-desc">Started as the first person on the US team and built the product from the ground up. As the owner of UX/UI, my goal was to hire the best people and continuously improve the experience.</p>
-            <p className="work-role">Director of UX Design and UI Architecture @ Ataya</p>
-          </div>
+          <p className="work-meta">2022 · Ataya · Director of UX Design and UI Architecture</p>
+          <h2 className="work-title">Universal Connectivity Platform</h2>
+          <p className="work-desc">Founding UX and engineering hire. Built the design function from zero, shipped the MVP in under four months, and defined the UX architecture for a unified private 5G and Wi-Fi platform.</p>
+          <span className="work-card-link">Read case study →</span>
         </li>
 
         <li className="work-item" onClick={() => navigate('/work/zerotrust')}>
-          <div className="work-year">
-            <img src={`${base}images/zero_trust_network_security/thumb.jpg`} className="work-thumb" alt="" />
-            <span className="work-year-label">2020</span>
-          </div>
-          <div className="work-info">
-            <h2 className="work-title">Zero Trust Network Security</h2>
-            <p className="work-desc">Over two years at Elisity, I made major design decisions, worked with key stakeholders, and delivered a high-quality enterprise product from the ground up.</p>
-            <p className="work-role">Head of UX Design &amp; UI Architect @ Elisity</p>
-          </div>
+          <p className="work-meta">2020 · Elisity · Head of UX Design &amp; UI Architect</p>
+          <h2 className="work-title">Zero Trust Network Security</h2>
+          <p className="work-desc">Led UX and UI engineering for a cloud-native Zero Trust platform. Embedded end-to-end research and design operations, improving task success rates by 30% and contributing to a $26M funding round.</p>
+          <span className="work-card-link">Read case study →</span>
         </li>
 
       </ul>

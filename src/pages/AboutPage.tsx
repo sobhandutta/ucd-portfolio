@@ -19,7 +19,7 @@ export default function AboutPage() {
         <div className="about-left">
           <p className="about-headline">Product Direction<br />+ Design +<br />Engineering</p>
           <p className="about-tagline">What I do</p>
-          <p className="about-what">Designing a solution requires refinement until it reaches the optimal point: a balance between familiar and unique.</p>
+          <p className="about-what">Design that can't be built isn't design. I've spent two decades on both sides of that line.</p>
           <button className="ask-btn" onClick={open}>
             <SparkleIcon />
             Ask anything about me
@@ -33,24 +33,31 @@ export default function AboutPage() {
           </div>
         </div>
         <div className="about-right">
-          <p className="about-body">As the Head of UX &amp; UI at Ataya, I am responsible for leading products from their initial design stages to successful launches. With two decades of hands-on experience, I specialize in UX Design and strategy, Software Development, and team leadership across various locations. My career reflects a deep commitment to creating exceptional user experiences and driving innovation in digital product design.</p>
-          <p className="about-body">Thank you for visiting my profile. If you're interested in learning more about my experience or wish to discuss products and the creative world, please feel free to drop me a note. I would love to connect and explore potential collaborations.</p>
+          <p className="about-eyebrow">UX &amp; Engineering Director &nbsp;·&nbsp; 5G / Zero Trust / AI &nbsp;·&nbsp; 20+ Years</p>
+          <h1 className="about-hero-headline">Hi! I'm Sobhan, a UX and engineering leader building from both sides of the handoff.</h1>
+
+          <p className="about-body">I came up through visual arts, moved into UI engineering, and have spent two decades closing the gap between the two. As the <strong>founding UX and engineering hire at Ataya</strong>, I built the design and frontend function from zero, delivering the <strong>MVP in under four months</strong> and shipping a design system that <strong>cut development cycles by 40%.</strong></p>
+
+          <p className="about-body">Before Ataya, I led UX and UI engineering at Elisity, where our team's work on a <strong>cloud-native Zero Trust platform</strong> contributed to a <strong>$26M funding round.</strong> And before that, <strong>14 years at Nuance</strong> (through its acquisition by Microsoft), shipping enterprise analytics and data visualization tools used by <strong>Fortune 500 companies</strong> and global telecom providers. My role has never been to design in isolation. It's to bring user insight into the room before the roadmap is written, and stay close enough to engineering that nothing gets lost in translation.</p>
 
           <div className="about-pillar">
-            <p className="about-pillar-label">Leadership</p>
-            <p className="about-pillar-text">I have led complex product initiatives for the past five years and managed a global design and engineering team. My leadership extends beyond design and engineering; I collaborate closely with product, customer success, and marketing teams to align our efforts and drive product success. My approach to leadership emphasizes empowerment, collaboration, and a shared vision for creating outstanding user experiences.</p>
+            <p className="about-pillar-label">How I build teams</p>
+            <p className="about-pillar-slogan">Give the team the problem, not the answer.</p>
+            <p className="about-pillar-text">I lead by giving my team real ownership. Not tasks, but problems. I set the strategic direction, then get out of the way until they need me. I've built and managed <strong>globally distributed design and engineering teams across four time zones</strong>, with a consistent focus on cross-functional alignment: design, product, and engineering working from the same goals, not parallel roadmaps. My measure of a well-led team is one that can ship without me in the room.</p>
             <button className="about-pillar-link" onClick={() => navigate('/about/leadership-style')}>My leadership style →</button>
           </div>
 
           <div className="about-pillar">
-            <p className="about-pillar-label">User Experience</p>
-            <p className="about-pillar-text">I am a hands-on UX/UI strategist and design leader, deeply involved in the cross-functional development of best practices in UX/UI design. My focus is on championing the needs of customers and end users, ensuring that every product we create provides intuitive and engaging experiences. I excel at bridging the gap between user needs and technical feasibility, delivering beautiful and functional designs.</p>
+            <p className="about-pillar-label">How I approach design</p>
+            <p className="about-pillar-slogan">Bring the problem to the roadmap. Not just the solution.</p>
+            <p className="about-pillar-text">I run research before pitching features, not after. That means I often bring the problem to the roadmap, not just the solution someone else scoped. I work hands-on through the full process: <strong>generative research, systems design, prototyping, and validation.</strong> The case studies on this site trace that process from brief through launch.</p>
             <button className="about-pillar-link" onClick={() => navigate('/')}>See case studies →</button>
           </div>
 
           <div className="about-pillar">
-            <p className="about-pillar-label">Engineering</p>
-            <p className="about-pillar-text">With a strong background in front-end software engineering, I bring strategic leadership to enterprise software and multi-platform cloud user experiences. I have a proven track record in defining and implementing UI design and development for Cloud and On-premise deployments. My technical expertise ensures that design concepts are innovative, technically sound, and scalable.</p>
+            <p className="about-pillar-label">How I bridge design and code</p>
+            <p className="about-pillar-slogan">I prototype in code when Figma isn't fast enough.</p>
+            <p className="about-pillar-text">My engineering background isn't a footnote. It changes how I design. I sit in engineering standups and have shipped <strong>UI architecture spanning cloud and on-premise deployments.</strong> At Ataya, integrating AI-assisted tools into our workflow <strong>cut development turnaround by 5×.</strong> That dual lens of craft and code is what I bring to every product I lead.</p>
           </div>
 
         </div>
